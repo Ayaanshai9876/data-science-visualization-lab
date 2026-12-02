@@ -75,10 +75,4 @@ data-science-visualization-lab/
 
 To gain practical knowledge of data handling, analysis, and visualization using Python libraries and understand how data can be represented through different graphical techniques.
 
-## 👨‍💻 Author
-
-**Your Name**
-
----
-
 ⭐ If you find this repository useful, feel free to star it!
